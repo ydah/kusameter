@@ -1,29 +1,28 @@
-<div align="center">
-  <h1>🌱 Kusameter</h1>
-  <p><strong>Count public GitHub contributions across any date range.</strong></p>
+<h1 align="center">
+  <a href="https://ydah.github.io/kusameter/"><img src="docs/gem.svg" width="80" alt=""></a><br>
+  kusameter
+</h1>
+
+<p align="center"><strong>Count public GitHub contributions across any date range.</strong></p>
 
 <p align="center">
   <a href="https://rubygems.org/gems/kusameter"><img src="https://img.shields.io/gem/v/kusameter?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
-  <a href="https://rubygems.org/gems/kusameter"><img src="https://img.shields.io/gem/dt/kusameter?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
   <a href="kusameter.gemspec"><img src="https://img.shields.io/badge/Ruby-3.3%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.3.0"></a>
   <a href="https://github.com/ydah/kusameter/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/kusameter/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ydah/kusameter/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/kusameter/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
-  <a href="https://github.com/ydah/kusameter/issues"><img src="https://img.shields.io/github/issues/ydah/kusameter?style=flat-square&amp;label=issues" alt="Open issues"></a>
+  <a href="https://ydah.github.io/kusameter/">Website</a> · <a href="https://ydah.github.io/kusameter/reference/">Reference Guide</a>
 </p>
 
-  <p>
+<p>
     <a href="#features">Features</a> ·
     <a href="#installation">Installation</a> ·
     <a href="#quick-start">Quick start</a> ·
     <a href="#cli-reference">CLI reference</a> ·
     <a href="#ruby-api">Ruby API</a>
   </p>
-</div>
+
 
 ---
 

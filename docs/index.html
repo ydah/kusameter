@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Count GitHub contributions by date | kusameter</title>
+  <meta name="description" content="Ruby CLI and API for counting public GitHub PRs, commits, issues, and reviews by date range.">
+  <link rel="icon" href="./gem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Project">
+    <a class="brand" href="./"><img src="./gem.svg" width="36" height="36" alt="">kusameter</a>
+    <a href="./reference/">Reference Guide</a><a href="https://github.com/ydah/kusameter">GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <h1>Count GitHub contributions by date</h1>
+    <p>Ruby CLI and API for counting public GitHub PRs, commits, issues, and reviews by date range.</p>
+    <div class="actions">
+      <a class="primary" href="#start">Get started <span aria-hidden="true">→</span></a>
+      <a href="./reference/">Reference Guide</a>
+    </div>
+  </div>
+  <div class="start" id="start">
+    <section>
+      <h2>Quick start</h2>
+      <p>Install from RubyGems with Ruby ≥ 3.3.0.</p>
+      <pre><code>gem install kusameter</code></pre>
+      <a href="https://github.com/ydah/kusameter#installation">Installation on GitHub</a>
+      <a href="https://rubygems.org/gems/kusameter">Releases on RubyGems</a>
+    </section>
+    <section class="example">
+      <h2>Example <small>Shell</small></h2>
+      <pre tabindex="0"><code>kusameter octocat
+kusameter octocat --year 2025 --period H1 --by-repo
+kusameter octocat --from 2025-04-01 --to 2025-09-30 --exclude-own
+kusameter alice bob --year 2025 --format csv &gt; contributions.csv
+kusameter octocat --source search --merged-only --format json</code></pre>
+      <a href="https://github.com/ydah/kusameter#cli-reference">View example on main <span aria-hidden="true">↗</span></a>
+    </section>
+  </div>
+</main>
+<footer>
+  <a href="https://rubygems.org/gems/kusameter">RubyGems</a>
+  <a href="https://github.com/ydah/kusameter#readme">README</a>
+  <a href="https://github.com/ydah/kusameter/issues">Issues</a>
+</footer>
+</body>
+</html>
