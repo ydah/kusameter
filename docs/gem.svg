@@ -1,8 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>kusameter</title>
-  <path fill="#2149a6" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#3b8cd8" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#18247b" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#296fd1" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M27 53Q16 29 56 24Q55 61 27 53ZM23 57l23-23M35 45v-8" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>kusameter — A sprout from the contributions grid</title>
+  <rect fill="#C0E883" x="12" y="58" width="13" height="13" rx="3"/>
+  <rect fill="#189F6A" x="12" y="74" width="13" height="13" rx="3"/>
+  <rect fill="#62C572" x="28" y="58" width="13" height="13" rx="3"/>
+  <rect fill="#08765A" x="28" y="74" width="13" height="13" rx="3"/>
+  <rect fill="#189F6A" x="44" y="58" width="13" height="13" rx="3"/>
+  <rect fill="#C0E883" x="44" y="74" width="13" height="13" rx="3"/>
+  <rect fill="#08765A" x="60" y="58" width="13" height="13" rx="3"/>
+  <rect fill="#62C572" x="60" y="74" width="13" height="13" rx="3"/>
+  <rect fill="#C0E883" x="76" y="58" width="13" height="13" rx="3"/>
+  <rect fill="#189F6A" x="76" y="74" width="13" height="13" rx="3"/>
+  <path fill="#249E59" d="M52 56Q41 5 86 8 89 43 55 43V56Z"/>
+  <path fill="#77BC43" d="M48 56Q53 18 16 20 19 51 45 47V56Z"/>
 </svg>
